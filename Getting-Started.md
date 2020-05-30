@@ -21,7 +21,7 @@ window.setFlag(GLFW.GLFW_FOCUSED, true);
 
 The flags shown above allow for the window to be invisible initially for setup, allow the window to be resized after creation and add initial focus for input on creation. More documentation can be found for additional window flags/hints [here](https://www.glfw.org/docs/latest/group__window.html#gaeea7cbc03373a41fb51cfbf9f2a5d4c6).
 
-Finally, once the window is configured to our liking, we can now create the physical window with the following line of code:
+Finally, once the window is configured to your liking, the physical window can be created with the following line of code:
 ```java
 
 // Width (int) in pixels of window
